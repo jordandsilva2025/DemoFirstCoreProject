@@ -1,0 +1,240 @@
+E:\Star_HR API\StarHrAPI\bin\StarHrAPI.dll.config
+E:\Star_HR API\StarHrAPI\bin\StarHrAPI.dll
+E:\Star_HR API\StarHrAPI\bin\StarHrAPI.pdb
+E:\Star_HR API\StarHrAPI\bin\roslyn\csc.exe
+E:\Star_HR API\StarHrAPI\bin\roslyn\csc.exe.config
+E:\Star_HR API\StarHrAPI\bin\roslyn\csc.rsp
+E:\Star_HR API\StarHrAPI\bin\roslyn\csi.exe
+E:\Star_HR API\StarHrAPI\bin\roslyn\csi.exe.config
+E:\Star_HR API\StarHrAPI\bin\roslyn\csi.rsp
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.AppContext.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Collections.Immutable.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Console.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Globalization.Calendars.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.IO.Compression.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.IO.FileSystem.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Net.Http.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Net.Sockets.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Reflection.Metadata.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.ValueTuple.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.XPath.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Star_HR API\StarHrAPI\bin\roslyn\vbc.exe
+E:\Star_HR API\StarHrAPI\bin\roslyn\vbc.exe.config
+E:\Star_HR API\StarHrAPI\bin\roslyn\vbc.rsp
+E:\Star_HR API\StarHrAPI\bin\roslyn\VBCSCompiler.exe
+E:\Star_HR API\StarHrAPI\bin\roslyn\VBCSCompiler.exe.config
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.Memory.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.TimeProvider.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Logging.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Tokens.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.Jwt.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.OAuth.dll
+E:\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.Bson.dll
+E:\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.dll
+E:\Star_HR API\StarHrAPI\bin\Owin.dll
+E:\Star_HR API\StarHrAPI\bin\System.Buffers.dll
+E:\Star_HR API\StarHrAPI\bin\System.Diagnostics.DiagnosticSource.dll
+E:\Star_HR API\StarHrAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+E:\Star_HR API\StarHrAPI\bin\System.Memory.dll
+E:\Star_HR API\StarHrAPI\bin\System.Net.Http.Formatting.dll
+E:\Star_HR API\StarHrAPI\bin\System.Numerics.Vectors.dll
+E:\Star_HR API\StarHrAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Star_HR API\StarHrAPI\bin\System.Text.Encodings.Web.dll
+E:\Star_HR API\StarHrAPI\bin\System.Text.Json.dll
+E:\Star_HR API\StarHrAPI\bin\System.Threading.Tasks.Extensions.dll
+E:\Star_HR API\StarHrAPI\bin\System.ValueTuple.dll
+E:\Star_HR API\StarHrAPI\bin\System.Web.Http.dll
+E:\Star_HR API\StarHrAPI\bin\System.Web.Http.Owin.dll
+E:\Star_HR API\StarHrAPI\bin\System.Web.Http.WebHost.dll
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.Memory.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.TimeProvider.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Logging.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Tokens.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.Jwt.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.OAuth.xml
+E:\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.Bson.pdb
+E:\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.Bson.xml
+E:\Star_HR API\StarHrAPI\bin\System.Buffers.xml
+E:\Star_HR API\StarHrAPI\bin\System.Diagnostics.DiagnosticSource.xml
+E:\Star_HR API\StarHrAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+E:\Star_HR API\StarHrAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+E:\Star_HR API\StarHrAPI\bin\System.Memory.xml
+E:\Star_HR API\StarHrAPI\bin\System.Net.Http.Formatting.xml
+E:\Star_HR API\StarHrAPI\bin\System.Numerics.Vectors.xml
+E:\Star_HR API\StarHrAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Star_HR API\StarHrAPI\bin\System.Text.Encodings.Web.xml
+E:\Star_HR API\StarHrAPI\bin\System.Text.Json.xml
+E:\Star_HR API\StarHrAPI\bin\System.Threading.Tasks.Extensions.xml
+E:\Star_HR API\StarHrAPI\bin\System.ValueTuple.xml
+E:\Star_HR API\StarHrAPI\bin\System.Web.Http.xml
+E:\Star_HR API\StarHrAPI\bin\System.Web.Http.Owin.xml
+E:\Star_HR API\StarHrAPI\bin\System.Web.Http.WebHost.xml
+E:\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.xml
+E:\Star_HR API\StarHrAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.csproj.AssemblyReference.cache
+E:\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.csproj.CoreCompileInputs.cache
+E:\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.csproj.CopyComplete
+E:\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.dll
+E:\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.pdb
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\StarHrAPI.dll.config
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\StarHrAPI.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\StarHrAPI.pdb
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\csc.exe
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\csc.exe.config
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\csc.rsp
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\csi.exe
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\csi.exe.config
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\csi.rsp
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.AppContext.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Collections.Immutable.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Console.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Globalization.Calendars.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.IO.Compression.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.IO.FileSystem.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Net.Http.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Net.Sockets.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Reflection.Metadata.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.ValueTuple.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.XPath.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\vbc.exe
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\vbc.exe.config
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\vbc.rsp
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\VBCSCompiler.exe
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\roslyn\VBCSCompiler.exe.config
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.Memory.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.TimeProvider.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Logging.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Tokens.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.Jwt.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.OAuth.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.Bson.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Owin.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Buffers.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Diagnostics.DiagnosticSource.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Memory.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Net.Http.Formatting.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Numerics.Vectors.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Text.Encodings.Web.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Text.Json.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Threading.Tasks.Extensions.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.ValueTuple.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Web.Http.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Web.Http.Owin.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Web.Http.WebHost.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.Memory.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Bcl.TimeProvider.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Logging.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.IdentityModel.Tokens.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.Jwt.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.Owin.Security.OAuth.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.Bson.pdb
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.Bson.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Buffers.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Diagnostics.DiagnosticSource.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Memory.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Net.Http.Formatting.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Numerics.Vectors.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Text.Encodings.Web.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Text.Json.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Threading.Tasks.Extensions.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.ValueTuple.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Web.Http.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Web.Http.Owin.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\System.Web.Http.WebHost.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Newtonsoft.Json.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.csproj.AssemblyReference.cache
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.csproj.CoreCompileInputs.cache
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.csproj.CopyComplete
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.dll
+E:\Star HR Mumbai\Star_HR API\StarHrAPI\obj\Release\StarHrAPI.pdb

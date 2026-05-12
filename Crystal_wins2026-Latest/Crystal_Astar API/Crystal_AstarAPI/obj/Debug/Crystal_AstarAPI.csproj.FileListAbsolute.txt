@@ -1,0 +1,1200 @@
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Final Work\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\New Project CrystalAstar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Bhushan\Crystal_Astar\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Ritesh Vaishya\Bhushan\New Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Ritesh Vaishya\CrystalWins\New_Version\New_Project\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Dharmesh\CW\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Bhushan\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+\\192.168.10.178\d$\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Final Work\Crystal_Wins_2026\Crystal_Wins\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll.config
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Crystal_AstarAPI.pdb
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.exe.config
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csc.rsp
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.exe.config
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\csi.rsp
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.AppContext.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Console.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Globalization.Calendars.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Http.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Net.Sockets.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.ValueTuple.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.exe.config
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\vbc.rsp
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Owin.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.Memory.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Bcl.TimeProvider.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Logging.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.IdentityModel.Tokens.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.Jwt.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.pdb
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.Bson.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Buffers.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Diagnostics.DiagnosticSource.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Memory.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Net.Http.Formatting.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Numerics.Vectors.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Encodings.Web.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Text.Json.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Threading.Tasks.Extensions.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.ValueTuple.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.Owin.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\System.Web.Http.WebHost.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Newtonsoft.Json.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.AssemblyReference.cache
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.csproj.CoreCompileInputs.cache
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_.EB7BA9E3.Up2Date
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.dll
+D:\Crystal_wins2026-Latest\Crystal_Astar API\Crystal_AstarAPI\obj\Debug\Crystal_AstarAPI.pdb
